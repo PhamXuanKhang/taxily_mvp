@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taxily - Chi tiết hóa đơn</title>
+    <link rel="stylesheet" href="base-styles.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <div class="status-left">9:41</div>
+            <div class="status-right">
+                <div class="battery-dots">
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                </div>
+                <span style="margin-left: 8px;">100%</span>
+            </div>
+        </div>
+
+        <button class="back-button">←</button>
+
+        <!-- Screen Content -->
+        <div class="screen-content" style="padding: 20px 24px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+                <h1 style="font-size: 24px; font-weight: 700; color: #0f172a;">INV-2024-003</h1>
+                <button style="background: none; border: none; font-size: 20px; color: #374151;">⋮</button>
+            </div>
+            
+            <div style="background: white; border-radius: 12px; padding: 20px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                    <div class="invoice-status status-paid">Đã thanh toán</div>
+                    <div style="text-align: right;">
+                        <div style="font-size: 24px; font-weight: 700; color: #0f172a;">2,450,000₫</div>
+                        <div style="font-size: 14px; color: #64748b;">Đã bao gồm VAT</div>
+                    </div>
+                </div>
+                
+                <div style="border-top: 1px solid #f1f5f9; padding-top: 16px;">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px;">
+                        <div>
+                            <div style="font-size: 12px; color: #64748b; margin-bottom: 4px;">NGÀY TẠO</div>
+                            <div style="font-weight: 600; color: #0f172a;">15/03/2024</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 12px; color: #64748b; margin-bottom: 4px;">HẠN THANH TOÁN</div>
+                            <div style="font-weight: 600; color: #0f172a;">30/03/2024</div>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-bottom: 16px;">
+                        <div style="font-size: 12px; color: #64748b; margin-bottom: 4px;">KHÁCH HÀNG</div>
+                        <div style="font-weight: 600; color: #0f172a; margin-bottom: 4px;">Công ty TNHH ABC</div>
+                        <div style="font-size: 14px; color: #64748b;">
+                            123 Đường Nguyễn Văn Linh, Quận 7, TP.HCM<br>
+                            Điện thoại: 0123 456 789<br>
+                            Email: contact@abc.com
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="background: white; border-radius: 12px; padding: 20px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);">
+                <h3 style="font-size: 16px; font-weight: 600; color: #0f172a; margin-bottom: 16px;">Chi tiết sản phẩm/dịch vụ</h3>
+                
+                <div style="border-bottom: 1px solid #f1f5f9; padding-bottom: 12px; margin-bottom: 12px;">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 4px;">
+                        <div style="flex: 1;">
+                            <div style="font-weight: 600; color: #0f172a; margin-bottom: 4px;">Dịch vụ tư vấn thuế</div>
+                            <div style="font-size: 14px; color: #64748b;">Số lượng: 1 × 2,000,000₫</div>
+                        </div>
+                        <div style="font-weight: 600; color: #0f172a;">2,000,000₫</div>
+                    </div>
+                </div>
+                
+                <div style="border-bottom: 1px solid #f1f5f9; padding-bottom: 12px; margin-bottom: 12px;">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 4px;">
+                        <div style="flex: 1;">
+                            <div style="font-weight: 600; color: #0f172a; margin-bottom: 4px;">Phí xử lý hồ sơ</div>
+                            <div style="font-size: 14px; color: #64748b;">Số lượng: 1 × 200,000₫</div>
+                        </div>
+                        <div style="font-weight: 600; color: #0f172a;">200,000₫</div>
+                    </div>
+                </div>
+                
+                <div style="padding-top: 12px; border-top: 2px solid #f1f5f9;">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                        <span style="color: #64748b;">Tạm tính:</span>
+                        <span style="color: #0f172a;">2,200,000₫</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                        <span style="color: #64748b;">VAT (10%):</span>
+                        <span style="color: #0f172a;">220,000₫</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                        <span style="color: #64748b;">Giảm giá:</span>
+                        <span style="color: #0f172a;">0₫</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; font-size: 18px; font-weight: 700; color: #0f172a; padding-top: 8px; border-top: 1px solid #f1f5f9;">
+                        <span>Tổng cộng:</span>
+                        <span>2,450,000₫</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="display: flex; gap: 12px; margin-bottom: 100px;">
+                <button style="flex: 1; background: transparent; color: #2f80ed; border: 2px solid #2f80ed; padding: 12px; border-radius: 8px; font-weight: 600;">Tải PDF</button>
+                <button style="flex: 1; background: #2f80ed; color: white; border: none; padding: 12px; border-radius: 8px; font-weight: 600;">Gửi email</button>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+            <div class="nav-item">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Trang chủ</div>
+            </div>
+            <div class="nav-item active">
+                <div class="nav-icon">📄</div>
+                <div class="nav-label">Hóa đơn</div>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon">📊</div>
+                <div class="nav-label">Báo cáo</div>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Tài khoản</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

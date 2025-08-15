@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taxily - Tạo hóa đơn mới</title>
+    <link rel="stylesheet" href="base-styles.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <div class="status-left">9:41</div>
+            <div class="status-right">
+                <div class="battery-dots">
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                </div>
+                <span style="margin-left: 8px;">100%</span>
+            </div>
+        </div>
+
+        <button class="back-button">←</button>
+
+        <!-- Screen Content -->
+        <div class="screen-content" style="padding: 20px 24px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+                <h1 style="font-size: 24px; font-weight: 700; color: #0f172a;">Tạo hóa đơn mới</h1>
+                <button style="background: none; border: none; font-size: 16px; color: #2f80ed; font-weight: 600;">Lưu nháp</button>
+            </div>
+            
+            <div style="margin-bottom: 100px;">
+                <div class="form-group">
+                    <label class="form-label">Khách hàng *</label>
+                    <div style="position: relative;">
+                        <input type="text" class="form-input" placeholder="Chọn hoặc thêm khách hàng mới" style="padding-right: 40px;">
+                        <span style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: #9ca3af;">🔍</span>
+                    </div>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px;">
+                    <div class="form-group">
+                        <label class="form-label">Ngày tạo</label>
+                        <input type="date" class="form-input" value="2024-03-15">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Hạn thanh toán</label>
+                        <input type="date" class="form-input" value="2024-03-30">
+                    </div>
+                </div>
+                
+                <div style="background: white; border-radius: 12px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                        <h3 style="font-size: 16px; font-weight: 600; color: #0f172a;">Sản phẩm/Dịch vụ</h3>
+                        <button style="background: none; border: none; color: #2f80ed; font-size: 24px;">+</button>
+                    </div>
+                    
+                    <div style="border: 2px dashed #e5e7eb; border-radius: 8px; padding: 20px; text-align: center; color: #9ca3af;">
+                        <div style="font-size: 24px; margin-bottom: 8px;">📦</div>
+                        <div style="font-size: 14px;">Nhấn + để thêm sản phẩm/dịch vụ</div>
+                    </div>
+                </div>
+                
+                <div style="background: white; border-radius: 12px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);">
+                    <h3 style="font-size: 16px; font-weight: 600; color: #0f172a; margin-bottom: 16px;">Tổng kết</h3>
+                    
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                        <span style="color: #64748b;">Tạm tính:</span>
+                        <span style="color: #0f172a;">0₫</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                        <span style="color: #64748b;">VAT (10%):</span>
+                        <span style="color: #0f172a;">0₫</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                        <span style="color: #64748b;">Giảm giá:</span>
+                        <span style="color: #0f172a;">0₫</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; font-size: 18px; font-weight: 700; color: #0f172a; padding-top: 8px; border-top: 1px solid #f1f5f9;">
+                        <span>Tổng cộng:</span>
+                        <span>0₫</span>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Ghi chú</label>
+                    <textarea class="form-input" rows="3" placeholder="Thêm ghi chú cho hóa đơn (tùy chọn)" style="resize: vertical; min-height: 80px;"></textarea>
+                </div>
+                
+                <div style="display: flex; gap: 12px; margin-top: 24px;">
+                    <button style="flex: 1; background: transparent; color: #64748b; border: 2px solid #e5e7eb; padding: 12px; border-radius: 8px; font-weight: 600;">Hủy</button>
+                    <button style="flex: 1; background: #2f80ed; color: white; border: none; padding: 12px; border-radius: 8px; font-weight: 600;">Tạo hóa đơn</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+            <div class="nav-item">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Trang chủ</div>
+            </div>
+            <div class="nav-item active">
+                <div class="nav-icon">📄</div>
+                <div class="nav-label">Hóa đơn</div>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon">📊</div>
+                <div class="nav-label">Báo cáo</div>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Tài khoản</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

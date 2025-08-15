@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taxily - Danh sách hóa đơn</title>
+    <link rel="stylesheet" href="base-styles.css">
+</head>
+<body>
+    <div class="mobile-frame">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <div class="status-left">9:41</div>
+            <div class="status-right">
+                <div class="battery-dots">
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                </div>
+                <span style="margin-left: 8px;">100%</span>
+            </div>
+        </div>
+
+        <!-- Screen Content -->
+        <div class="screen-content" style="padding: 20px 24px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                <h1 style="font-size: 24px; font-weight: 700; color: #0f172a;">Hóa đơn</h1>
+                <button style="background: none; border: none; font-size: 20px; color: #374151;">🔍</button>
+            </div>
+            
+            <div class="nav-tabs">
+                <div class="nav-tab active">Tất cả</div>
+                <div class="nav-tab">Đã thanh toán</div>
+                <div class="nav-tab">Chưa thanh toán</div>
+            </div>
+            
+            <div style="margin-bottom: 100px;">
+                <div class="invoice-card">
+                    <div class="invoice-header">
+                        <div>
+                            <div class="invoice-number">INV-2024-003</div>
+                            <div style="font-size: 14px; color: #64748b; margin-top: 4px;">Công ty TNHH ABC</div>
+                        </div>
+                        <div class="invoice-status status-paid">Đã thanh toán</div>
+                    </div>
+                    <div class="invoice-details">
+                        Ngày tạo: 15/03/2024<br>
+                        Hạn thanh toán: 30/03/2024
+                    </div>
+                    <div class="invoice-amount">2,450,000₫</div>
+                </div>
+                
+                <div class="invoice-card">
+                    <div class="invoice-header">
+                        <div>
+                            <div class="invoice-number">INV-2024-002</div>
+                            <div style="font-size: 14px; color: #64748b; margin-top: 4px;">Cửa hàng XYZ</div>
+                        </div>
+                        <div class="invoice-status status-pending">Chờ thanh toán</div>
+                    </div>
+                    <div class="invoice-details">
+                        Ngày tạo: 12/03/2024<br>
+                        Hạn thanh toán: 27/03/2024
+                    </div>
+                    <div class="invoice-amount">1,200,000₫</div>
+                </div>
+                
+                <div class="invoice-card">
+                    <div class="invoice-header">
+                        <div>
+                            <div class="invoice-number">INV-2024-001</div>
+                            <div style="font-size: 14px; color: #64748b; margin-top: 4px;">Doanh nghiệp DEF</div>
+                        </div>
+                        <div class="invoice-status status-overdue">Quá hạn</div>
+                    </div>
+                    <div class="invoice-details">
+                        Ngày tạo: 01/03/2024<br>
+                        Hạn thanh toán: 16/03/2024
+                    </div>
+                    <div class="invoice-amount">850,000₫</div>
+                </div>
+                
+                <div class="invoice-card">
+                    <div class="invoice-header">
+                        <div>
+                            <div class="invoice-number">INV-2024-000</div>
+                            <div style="font-size: 14px; color: #64748b; margin-top: 4px;">Khách hàng cá nhân</div>
+                        </div>
+                        <div class="invoice-status status-paid">Đã thanh toán</div>
+                    </div>
+                    <div class="invoice-details">
+                        Ngày tạo: 28/02/2024<br>
+                        Hạn thanh toán: 15/03/2024
+                    </div>
+                    <div class="invoice-amount">500,000₫</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Action Button -->
+        <button class="floating-action">+</button>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+            <div class="nav-item">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Trang chủ</div>
+            </div>
+            <div class="nav-item active">
+                <div class="nav-icon">📄</div>
+                <div class="nav-label">Hóa đơn</div>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon">📊</div>
+                <div class="nav-label">Báo cáo</div>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Tài khoản</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
